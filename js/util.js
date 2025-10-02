@@ -10,4 +10,17 @@ const getRandomInteger = (a, b) => {
 const getRandomArrayElement = (elements) =>
   elements[getRandomInteger(0, elements.length - 1)];
 
+// функция которая принимает объект события и возвращает либо тру либо фолс в зависимости что это за key
+// const isEscapeKey = (evt) => evt.key === 'Escape';
+
+//и пример
+// document.addEventListener('keydown', (evt) => {
+//   if (isEscapeKey(evt)) {
+//     evt.preventDefault();
+//     объектПрименения.classList.add('hidden');
+//   }
+// });
+
 export { getRandomInteger, getRandomArrayElement };
+
+

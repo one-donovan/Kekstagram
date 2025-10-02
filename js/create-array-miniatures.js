@@ -11,23 +11,23 @@ const avatarRandomRange = {
 let commentRandomId = 1;
 const createComment = () => ({
   id: commentRandomId++,
-  avatar: `img/avatar-${ getRandomInteger(avatarRandomRange) }.svg`,
+  avatar: `img/avatar-${getRandomInteger(avatarRandomRange)}.svg`,
   message: getRandomArrayElement(MESSAGES),
   name: getRandomArrayElement(NAMES)
 });
 
 // Функция для генерации массива фотографий id сообщений лайков и комментария
-let photoRandomId = 1;
+let photoRandomId = 0;
 const createCommentObject = () => ({
   id: photoRandomId++,
-  url: `photos/${ photoRandomId }.jpg`,
+  url: `photos/${photoRandomId}.jpg`,
   description: getRandomArrayElement(MESSAGES),
   likes: getRandomInteger(MIN_LIKES, MAX_LIKES),
-  comments:  Array.from({ length: getRandomInteger(MIN_COMMENTS, MAX_COMMENTS) }, createComment),
+  comments: Array.from({ length: getRandomInteger(MIN_COMMENTS, MAX_COMMENTS) }, createComment),
 });
 
 const getArrayMiniatures = () =>
-  Array.from({ length: COUNT_RANDOM_OBJECT}, createCommentObject);
+  Array.from({ length: COUNT_RANDOM_OBJECT }, createCommentObject);
 
 export { getArrayMiniatures };
 
