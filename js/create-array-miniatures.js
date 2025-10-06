@@ -4,14 +4,14 @@ import { getRandomInteger, getRandomArrayElement } from './util.js';
 import { NAMES, MESSAGES, MIN_LIKES, MAX_LIKES, MIN_COMMENTS, MAX_COMMENTS, COUNT_RANDOM_OBJECT } from './data.js';
 
 const avatarRandomRange = {
-  min: 0,
+  min: 1,
   max: 6,
 };
 // Функция для генерации случайного комментария
-let commentRandomId = 1;
+let commentRandomId = 0;
 const createComment = () => ({
   id: commentRandomId++,
-  avatar: `img/avatar-${getRandomInteger(avatarRandomRange)}.svg`,
+  avatar: `img/avatar-${getRandomInteger(avatarRandomRange.min, avatarRandomRange.max)}.svg`,
   message: getRandomArrayElement(MESSAGES),
   name: getRandomArrayElement(NAMES)
 });
@@ -26,6 +26,7 @@ const createCommentObject = () => ({
   comments: Array.from({ length: getRandomInteger(MIN_COMMENTS, MAX_COMMENTS) }, createComment),
 });
 
+//генерирует массив случайных объектов с данными о фото и комментариях
 const getArrayMiniatures = () =>
   Array.from({ length: COUNT_RANDOM_OBJECT }, createCommentObject);
 

@@ -10,6 +10,10 @@ const getRandomInteger = (a, b) => {
 const getRandomArrayElement = (elements) =>
   elements[getRandomInteger(0, elements.length - 1)];
 
+export { getRandomInteger, getRandomArrayElement };
+
+
+// функция которая принимает объект события и возвращает либо тру либо фолс в зависимости что это за key
 // функция которая принимает объект события и возвращает либо тру либо фолс в зависимости что это за key
 // const isEscapeKey = (evt) => evt.key === 'Escape';
 
@@ -20,7 +24,3 @@ const getRandomArrayElement = (elements) =>
 //     объектПрименения.classList.add('hidden');
 //   }
 // });
-
-export { getRandomInteger, getRandomArrayElement };
-
-
