@@ -1,5 +1,7 @@
 import { getArrayMiniatures } from './create-array-miniatures';
 import { createThumbnail } from './create-thumbnail';
+import { initUploadModal } from './upload-photo-form.js';
+
 
 const mockedPhotos = getArrayMiniatures();
 const container = document.querySelector('.pictures');
@@ -12,3 +14,4 @@ mockedPhotos.forEach((photo) => {
 
 container.appendChild(fragment);
 
+initUploadModal();

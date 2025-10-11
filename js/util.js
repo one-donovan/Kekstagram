@@ -10,7 +10,17 @@ const getRandomInteger = (a, b) => {
 const getRandomArrayElement = (elements) =>
   elements[getRandomInteger(0, elements.length - 1)];
 
-export { getRandomInteger, getRandomArrayElement };
+// функция которая подбирает правильную форму слову в зависимости от числительного с которым это слово связано
+const numDecline = (num, nominative, genitiveSingular, genitivePlural) => {
+  if (num % 10 === 0 || num % 100 > 4 && num % 100 < 21) {
+    return genitivePlural;
+  }
+  return num % 10 === 1 ? nominative : genitiveSingular;
+};
+
+const isEscapeKey = (evt) => evt.key === 'Escape';
+
+export { getRandomInteger, getRandomArrayElement, isEscapeKey, numDecline };
 
 
 // функция которая принимает объект события и возвращает либо тру либо фолс в зависимости что это за key
