@@ -22,8 +22,6 @@ const isEscapeKey = (evt) => evt.key === 'Escape';
 
 export { getRandomInteger, getRandomArrayElement, isEscapeKey, numDecline };
 
-
-// функция которая принимает объект события и возвращает либо тру либо фолс в зависимости что это за key
 // функция которая принимает объект события и возвращает либо тру либо фолс в зависимости что это за key
 // const isEscapeKey = (evt) => evt.key === 'Escape';
 

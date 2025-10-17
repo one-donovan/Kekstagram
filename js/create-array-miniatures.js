@@ -7,7 +7,7 @@ const avatarRandomRange = {
   min: 1,
   max: 6,
 };
-// Функция для генерации случайного комментария
+// функция для генерации случайного комментария
 let commentRandomId = 0;
 const createComment = () => ({
   id: commentRandomId++,
@@ -16,7 +16,7 @@ const createComment = () => ({
   name: getRandomArrayElement(NAMES)
 });
 
-// Функция для генерации массива фотографий id сообщений лайков и комментария
+// функция для генерации массива фотографий id сообщений лайков и комментария
 let photoRandomId = 0;
 const createCommentObject = () => ({
   id: photoRandomId++,
